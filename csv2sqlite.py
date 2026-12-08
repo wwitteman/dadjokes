@@ -7,6 +7,7 @@ import csv
 import sqlite3
 import sys
 
+
 def slurp(csv_filename):
     db_name = csv_filename.split(".")[0]
     with open(csv_filename) as csv_filehandle:
